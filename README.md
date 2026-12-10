@@ -18,7 +18,7 @@ A simple command-line application in Python for tracking personal expenses. Expe
 ## Getting started
 
 ```bash
-git clone https://github.com/kubalebiedz31-hue/expense-tracker.git
+git clone https://github.com/kuba-lebiedz/expense-tracker.git
 cd expense-tracker
 python main.py
 ```
