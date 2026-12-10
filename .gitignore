@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal data file created by the app
+expenses.json
+
+# Editors
+.vscode/
+.idea/
